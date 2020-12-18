@@ -6,7 +6,7 @@ a Dynamic style plugin
 
 ## API
 ## 1. dynamicStyle<br>
-get another element size properties like margin, padding, font-size and assign to another element using equall or multiply
+get another element numeric properties like margin, padding, font-size and assign to another element using equall or multiply
 
 usage
 
